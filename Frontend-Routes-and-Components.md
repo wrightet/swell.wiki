@@ -9,7 +9,7 @@ Frontend Routes and Components
 * /user/userid
   * profile component
 
-*  /spot/:id
+* /spot/:id
   * Reviews for a spot
   * Spot info
 
