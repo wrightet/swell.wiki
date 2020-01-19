@@ -13,7 +13,11 @@ Surf Spots
 Reviews
 * Get /api/spots/:id/reviews -Get all reviews for a spot
 * Post /api/spots/:id/ reviews -Make a review for a spot
+* Patch /api/spots/:id/reviews/:id -Edit a review
+* Delete /api/spots/:id/reviews/:id -Delete a review
 
 Surf Sessions
 * Get /api/sessions -Get all surf sessions
-* Post /api/sessions -Write a new session
+* Post /api/sessions - Write a new session
+* Patch /api/sessions/:id -Edit a session
+* Delete /api/sessions/:id -Delete a session
