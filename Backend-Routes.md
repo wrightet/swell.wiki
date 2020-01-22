@@ -18,7 +18,6 @@ Reviews
 * Delete /api/spots/:id/reviews/:reviewId -Delete a review
 
 Surf Sessions
-* Get /api/sessions -Get all surf sessions
-* Post /api/sessions - Write a new session
-* Patch /api/sessions/:id -Edit a session
-* Delete /api/sessions/:id -Delete a session
+* Get /api/users/:id/sessions -Get all surf sessions
+* Post /api/users/:id/sessions - Write a new session
+* Delete /api/users/:id/sessions/:sessionId -Delete a session
